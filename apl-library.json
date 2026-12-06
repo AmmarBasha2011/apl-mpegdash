@@ -1,0 +1,20 @@
+{
+  "name": "mpegdash",
+  "package": "mpegdash",
+  "version": "1.0.0",
+  "title": "مكتبة mpegdash — مكتبة mpegdash للغة APL للغة APL",
+  "description": "مكتبة mpegdash للغة APL. كلمات عربية للغة APL تلف حزمة mpegdash.",
+  "entry": "mpegdash_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mpegdash"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mpegdash"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mpegdash"
+}
