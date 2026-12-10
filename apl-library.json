@@ -3,7 +3,7 @@
  "package": "mpegdash",
  "version": "1.0.0",
  "title": "مكتبة mpegdash للغة APL",
- "description": "مكتبة mpegdash للغة APL. كلمات عربية للغة APL تلف حزمة mpegdash.",
+ "description": "تحليل ملفات وصف البثّ MPEG-DASH بأسماء عربية: القراءة والكتابة.",
  "entry": "mpegdash_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
